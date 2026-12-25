@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>段仟 · 品牌视觉与内容策划</title>
+<meta name="description" content="段仟个人作品集：品牌视觉设计、空间落地工程、新媒体运营与 AI 全链路视觉应用。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --paper:#f1ede5;
+  --paper-2:#e9e3d6;
+  --card:#faf7f0;
+  --ink:#1d1a16;
+  --ink-2:#4a443c;
+  --ink-3:#8a8275;
+  --line:#d8d0c1;
+  --line-soft:#ece8e1;
+  --accent:#c2542a;
+  --accent-soft:#e7c6b6;
+  --green:#3f9e63;
+  --serif:"Noto Serif SC","Songti SC","SimSun",Georgia,serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#fff}
+
+/* ===== 顶部品牌条 ===== */
+.topbar{max-width:var(--maxw);margin:0 auto;padding:26px 28px 0;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--serif);font-weight:900;font-size:19px;letter-spacing:.02em}
+.brand em{color:var(--accent);font-style:normal}
+.topbar-name{font-size:13px;color:var(--ink-3)}
+
+/* ===== Hero 创意形象区 ===== */
+.hero{max-width:var(--maxw);margin:0 auto;padding:24px 28px 0;display:grid;grid-template-columns:1fr 320px;gap:44px;align-items:center;position:relative}
+.hero-text{display:flex;flex-direction:column;min-width:0;align-self:center}
+.hero-tag{font-size:12px;letter-spacing:.28em;color:var(--accent);font-weight:500;margin-bottom:14px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(3.2rem,8vw,6.2rem);line-height:1;letter-spacing:-.02em}
+.hero h1 .dot{color:var(--accent)}
+.hero-role{font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.45rem);color:var(--ink-2);margin-top:14px}
+.hero-lead{font-size:14.5px;color:var(--ink-2);max-width:520px;margin-top:14px;line-height:1.75}
+.hero-meta{position:relative;display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:20px;padding:14px 0 0}
+.hero-meta::before{content:"";position:absolute;top:0;left:0;width:150px;border-top:1px solid var(--line)}
+.hero-meta .m{flex:1;min-width:120px;font-size:13.5px;color:var(--ink-2)}
+.hero-meta .m b{display:block;font-size:11px;color:var(--ink-3);letter-spacing:.14em;margin-bottom:2px}
+.hero-portrait{position:relative;z-index:3;justify-self:end;align-self:center;width:100%;display:flex}
+.hero-portrait .bg-block{position:absolute;top:40px;right:-14px;bottom:0;left:14px;background:var(--accent);border-radius:4px;z-index:0}
+.hero-portrait img{position:relative;z-index:1;width:100%;height:auto;object-fit:contain;object-position:bottom center;filter:grayscale(1) contrast(1.08) brightness(.96)}
+.stamp{position:absolute;left:0;bottom:-24px;z-index:3;width:112px;height:112px;transform:rotate(-9deg);opacity:.95;color:var(--accent)}
+.stamp svg{width:100%;height:100%;display:block}
+.stamp-outer{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round}
+.stamp-inner{fill:none;stroke:currentColor;stroke-width:1.4}
+.stamp-crown{fill:currentColor}
+.stamp-stars{fill:currentColor;font-size:10px;text-anchor:middle;letter-spacing:2.5px}
+.stamp-num{fill:currentColor;font-family:var(--serif);font-weight:900;font-size:26px;text-anchor:middle}
+.stamp-txt{fill:currentColor;font-size:10.5px;font-weight:600;text-anchor:middle;letter-spacing:1.5px}
+
+/* ===== 分割线（人像底边压在其上） ===== */
+.divider{max-width:var(--maxw);margin:0 28px;border-top:1px solid var(--line);position:relative;z-index:1}
+
+/* ===== 主体：左固定卡 + 右侧 tab ===== */
+.layout{max-width:var(--maxw);margin:0 auto;padding:32px 28px 40px;display:grid;grid-template-columns:320px 1fr;gap:28px}
+
+.aside{position:sticky;top:28px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.block{margin-top:22px}
+.block h3{font-size:12px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase;margin-bottom:12px}
+.about{font-size:13.5px;color:var(--ink-2);line-height:1.85}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.tool{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink-2)}
+.tool b{flex:none;width:36px;height:36px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:700;color:var(--accent);background:var(--paper);letter-spacing:.02em}
+.edu-mini{display:flex;gap:14px;align-items:center}
+.edu-mini .edu-logo{flex:none;width:44px;height:44px;border-radius:50%;object-fit:contain}
+.em-school{font-size:14px;font-weight:600;color:var(--ink)}
+.em-sub{font-size:12.5px;color:var(--ink-3);margin-top:3px;line-height:1.6}
+.edu-cert{margin-top:12px;display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--line);padding:5px 12px;border-radius:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;border:1px solid var(--line);border-radius:2px;padding:6px 12px;color:var(--ink-2);background:var(--paper)}
+
+/* 右侧 tab */
+.main{min-width:0}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.tab{background:transparent;border:1px solid transparent;padding:10px 18px;font-family:var(--sans);font-size:15px;color:var(--ink-3);cursor:pointer;border-radius:6px;transition:.18s}
+.tab:hover{color:var(--ink);background:var(--card)}
+.tab.active{background:var(--accent);color:#fff;font-weight:700;border-color:var(--accent)}
+.panel{display:none}
+.panel.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.panel-title{font-family:var(--serif);font-weight:700;font-size:22px;margin-bottom:20px}
+.panel-title .en{font-size:12px;letter-spacing:.2em;color:var(--ink-3);text-transform:uppercase;font-family:var(--sans);margin-left:12px}
+
+/* 作品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.filter-btn{font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;padding:8px 16px;cursor:pointer;transition:.18s}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* 瀑布流 */
+.masonry{column-count:3;column-gap:16px}
+.m-item{break-inside:avoid;margin-bottom:16px;position:relative;overflow:hidden;border-radius:10px;background:var(--card);border:1px solid var(--line-soft);cursor:pointer;transition:.18s}
+.m-item:hover{border-color:var(--accent)}
+.m-item img{width:100%;height:auto;display:block;transition:transform .4s}
+.m-item:hover img{transform:scale(1.04)}
+.m-item .m-cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;background:linear-gradient(transparent,rgba(29,26,22,.8));color:#fff}
+.m-item .m-cap .mt{font-size:13.5px;font-weight:600;line-height:1.3}
+.m-item .m-cap .md{font-size:11px;color:#e6e1d8;margin-top:2px}
+.more-wrap{margin-top:4px;text-align:center}
+.more-btn{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 22px;cursor:pointer;transition:.18s}
+.more-btn:hover{border-color:var(--accent)}
+
+/* 经历 */
+.exp-list{display:grid;gap:0}
+.exp-item{display:grid;grid-template-columns:190px 1fr;gap:34px;padding:28px 0;border-top:1px solid var(--line)}
+.exp-item:last-child{border-bottom:1px solid var(--line)}
+.exp-date .yr{display:block;font-family:var(--serif);font-weight:700;font-size:19px;color:var(--ink);margin-bottom:2px}
+.exp-date .span{font-size:12.5px;color:var(--ink-3)}
+.exp-body .role{font-family:var(--serif);font-size:18px;font-weight:700}
+.exp-body .org{font-size:13.5px;color:var(--accent);margin:3px 0 13px;letter-spacing:.04em}
+.exp-body ul{list-style:none;display:grid;gap:9px}
+.exp-body li{font-size:14px;color:var(--ink-2);padding-left:20px;position:relative}
+.exp-body li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:1.5px;background:var(--accent)}
+
+/* 渠道 */
+.case-group-label{font-size:12px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase;margin:24px 0 14px}
+.case-group-label:first-child{margin-top:0}
+.channel-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.channel-card{display:flex;gap:18px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:22px 24px;transition:.18s}
+.channel-card.wide{grid-column:1/-1}
+.channel-card:hover{border-color:var(--accent)}
+.channel-card .ic{flex:none;width:44px;height:44px;border:1px solid var(--accent);border-radius:8px;display:flex;align-items:center;justify-content:center}
+.channel-card .ic.ic-text{border:none;background:transparent}
+.channel-card .ic svg{width:22px;height:22px;stroke:var(--accent)}
+.channel-card .ic img{width:22px;height:22px;object-fit:contain}
+.channel-card .ic img.ic-xhs{width:44px;height:auto}
+.channel-card .body{min-width:0;flex:1}
+.channel-card .ct{font-size:15.5px;font-weight:700;color:var(--ink)}
+.channel-card .cd{font-size:13px;color:var(--ink-3);margin-top:5px}
+.channel-card .cl{display:inline-flex;margin-top:10px;font-size:12.5px;color:var(--accent);border-bottom:1px solid var(--accent)}
+.qr-box{flex:none;width:104px;height:104px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;align-items:center;justify-content:center}
+.qr-box img{width:100%;height:100%;object-fit:contain}
+.qr-note{margin-top:8px;font-size:11.5px;color:var(--ink-3)}
+.qr-note b{color:var(--accent);font-weight:600}
+
+footer{max-width:var(--maxw);margin:0 auto;padding:10px 28px 30px;display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-3)}
+
+/* 灯箱 */
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(29,26,22,.93);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px 30px 22px}
+.lightbox.open{display:flex}
+.lb-stage{position:relative;max-width:100%}
+.lb-stage img{max-width:100%;max-height:74vh;object-fit:contain;border-radius:6px}
+.lightbox .close{position:absolute;top:18px;right:22px;z-index:2;color:#fff;font-size:30px;cursor:pointer;line-height:1}
+.lightbox .cap{color:#e6e1d8;font-size:13px;text-align:center}
+
+/* 响应式 */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:28px}
+  .hero-portrait{width:220px;height:auto;margin-bottom:0;justify-self:start}
+  .hero-portrait img{height:auto;object-fit:contain}
+  .hero-portrait .bg-block{top:24px}
+  .layout{grid-template-columns:1fr;padding-top:34px}
+  .aside{position:static}
+  .masonry{column-count:2}
+}
+@media(max-width:560px){
+  .masonry{column-count:1}
+  .channel-grid{grid-template-columns:1fr}
+
+  .exp-item{grid-template-columns:1fr;gap:10px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">DQ<em>.</em>CV</div>
+  <div class="topbar-name">段仟 · 品牌视觉策划</div>
+</header>
+
+<!-- 顶部：创意形象区（形象 + 联系方式） -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-tag">BRAND VISUAL / CONTENT PLANNING / AI CREATIVE</div>
+    <h1>段仟<span class="dot">.</span></h1>
+    <div class="hero-role">平面设计 · 品牌视觉 · 内容策划</div>
+    <p class="hero-lead">2013 年起从事设计工作，早期在服装连锁品牌总部负责线下物料、公众号运营与会员体系规划；后转入大型食品物流园区，统筹品牌视觉与新媒体内容全流程，覆盖海报展板、画册手册、空间形象落地与短视频运营。</p>
+    <div class="hero-meta">
+      <div class="m"><b>居住地</b>四川 · 成都市</div>
+      <div class="m"><b>电话</b>13******42</div>
+      <div class="m"><b>邮箱</b>51*****56@qq.com</div>
+    </div>
+  </div>
+  <div class="hero-portrait">
+    <div class="bg-block"></div>
+    <img src="assets/portrait-cut.png" alt="段仟个人照片">
+    <div class="stamp">
+      <svg viewBox="0 0 120 120" aria-label="10+ 年设计经验印章">
+        <polygon class="stamp-outer" points="60.0,4.0 69.2,13.9 81.4,8.3 86.1,20.9 99.6,20.4 99.1,33.9 111.7,38.6 106.1,50.8 116.0,60.0 106.1,69.2 111.7,81.4 99.1,86.1 99.6,99.6 86.1,99.1 81.4,111.7 69.2,106.1 60.0,116.0 50.8,106.1 38.6,111.7 33.9,99.1 20.4,99.6 20.9,86.1 8.3,81.4 13.9,69.2 4.0,60.0 13.9,50.8 8.3,38.6 20.9,33.9 20.4,20.4 33.9,20.9 38.6,8.3 50.8,13.9"/>
+        <circle class="stamp-inner" cx="60" cy="60" r="42"/>
+        <path class="stamp-crown" d="M49 28 L53 20 L57 26 L60 18 L63 26 L67 20 L71 28 Z"/>
+        <text class="stamp-stars" x="60" y="93">★★★</text>
+        <text class="stamp-num" x="60" y="58">10+</text>
+        <text class="stamp-txt" x="60" y="78">年设计经验</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 主体：左固定卡 + 右侧同级 tab -->
+<div class="layout">
+  <aside class="aside">
+    <div class="block">
+      <h3>求职意向</h3>
+      <div class="chips">
+        <span class="chip">品牌内容策划</span>
+        <span class="chip">企业文化宣传</span>
+        <span class="chip">视觉设计管理</span>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>掌握技能</h3>
+      <div class="chips">
+        <span class="chip">品牌 / VI 设计</span>
+        <span class="chip">海报展板</span>
+        <span class="chip">画册手册</span>
+        <span class="chip">空间形象落地</span>
+        <span class="chip">新媒体运营</span>
+        <span class="chip">文案策划</span>
+        <span class="chip">AI 绘图</span>
+        <span class="chip">AI 视频剪辑</span>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>擅长工具</h3>
+      <p class="about">跨部门沟通协调，熟悉选题、撰稿到成片的完整链路，可独立完成视觉设计与内容落地。</p>
+      <div class="tools">
+        <span class="tool"><b>PS</b>Photoshop</span>
+        <span class="tool"><b>CDR</b>CorelDRAW</span>
+        <span class="tool"><b>AI</b>Illustrator</span>
+        <span class="tool"><b>PR</b>Premiere</span>
+        <span class="tool"><b>剪映</b>短视频剪辑</span>
+        <span class="tool"><b>即梦</b>AI 绘图 · 视频</span>
+        <span class="tool"><b>GPT</b>ChatGPT</span>
+        <span class="tool"><b>MJ</b>Midjourney</span>
+        <span class="tool"><b>Gem</b>Google Gemini</span>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>教育背景</h3>
+      <div class="edu-mini">
+        <img class="edu-logo" src="assets/school-logo.png" alt="四川轻化工大学校徽">
+        <div>
+          <div class="em-school">四川理工学院（现四川轻化工大学）</div>
+          <div class="em-sub">本科 · 美术学专业 · 学士学位 · 2010 年入学</div>
+        </div>
+      </div>
+      <div class="edu-cert">中级茶艺师</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-panel="experience">工作经历</button>
+      <button class="tab" data-panel="channels">运营案例</button>
+      <button class="tab" data-panel="works">作品集</button>
+    </nav>
+
+    <section class="panel" id="panel-works">
+      <div class="panel-title">代表作品<span class="en">Selected Works</span></div>
+      <div class="filter-bar" id="filterBar"></div>
+      <div class="masonry" id="masonry"></div>
+      <div class="more-wrap" id="moreWrap"></div>
+    </section>
+
+    <section class="panel active" id="panel-experience">
+      <div class="panel-title">工作经历<span class="en">Experience</span></div>
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-date"><span class="yr">2017.06</span><span class="span">— 至今</span></div>
+          <div class="exp-body">
+            <div class="role">品牌视觉 / 新媒体策划（设计主管方向）</div>
+            <div class="org">海霸王西部食品物流园区 · 企划宣传岗</div>
+            <ul>
+              <li>负责园区品牌视觉物料与对外宣传内容，统筹海报、展板、画册、活动物料等平面产出。</li>
+              <li>承担内外宣文案、公众号、抖音与视频号内容策划，配合节点活动完成选题、撰稿与发布。</li>
+              <li>主导文化墙、标识碑、楼体广告、道旗等空间形象工程，从设计方案跟进到施工落地。</li>
+              <li>运用 AI 绘图、AI 视频与剪辑工具提升产出效率，沉淀可复用的视觉与文案模板。</li>
+              <li>兼顾集团名下德立庄酒店、馥朵芮中心等业务的视觉与宣传支持，按不同品牌口径协同产出。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-date"><span class="yr">2013</span><span class="span">— 2017</span></div>
+          <div class="exp-body">
+            <div class="role">平面设计 / 品牌运营</div>
+            <div class="org">嘉运通服装连锁店总部</div>
+            <ul>
+              <li>负责品牌线下物料设计，统筹各门店活动物料的设计、跟踪与数据统计汇报。</li>
+              <li>运营品牌官方公众号，完成线上内容策划、图文排版与日常发布。</li>
+              <li>参与会员制度规划与维护，配合营销节点完成会员活动与触达物料。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-channels">
+      <div class="panel-title">运营案例<span class="en">Operation Cases</span></div>
+
+      <div class="case-group-label">主账号运营</div>
+      <div class="channel-grid">
+        <a class="channel-card" href="https://www.cdhpw.cn/" target="_blank" rel="noopener">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></div>
+          <div class="body">
+            <div class="ct">企业官网 · 海霸王西部食品物流园区</div>
+            <div class="cd">参与设计制作，园区形象、品类介绍与新闻中心门户</div>
+            <span class="cl">cdhpw.cn ↗</span>
+          </div>
+        </a>
+        <a class="channel-card" href="https://www.douyin.com/user/MS4wLjABAAAAYipsB-hqcoWu1xHd9MwqskdbTumo6woTqGHEWb-F-YQ?from_tab_name=main" target="_blank" rel="noopener">
+          <div class="ic"><img src="assets/douyin.png" alt="抖音图标"></div>
+          <div class="body">
+            <div class="ct">抖音账号 · 海霸王西部食品物流园</div>
+            <div class="cd">负责运营，抖音号 HPWCD，已发布作品 226 条</div>
+            <span class="cl">抖音主页 ↗</span>
+          </div>
+        </a>
+        <div class="channel-card wide">
+          <div class="ic"><img src="assets/wechat.png" alt="微信图标"></div>
+          <div class="body">
+            <div class="ct">微信公众号 · 视频号</div>
+            <div class="cd">图文推文与短视频内容策划、剪辑与发布；视频号绑定公众号，可在公众号内跳转</div>
+            <div class="qr-note">扫码查阅</div>
+          </div>
+          <div class="qr-box"><img src="assets/wechat-qr.png" alt="微信公众号与视频号二维码"></div>
+        </div>
+      </div>
+
+      <div class="case-group-label">其他品牌 · 参与运营案例</div>
+      <div class="channel-grid">
+        <a class="channel-card" href="https://xhslink.com/o/tuHq1gRMy" target="_blank" rel="noopener">
+          <div class="ic ic-text"><img class="ic-xhs" src="assets/xhs.png" alt="小红书图标"></div>
+          <div class="body">
+            <div class="ct">馥朵芮礼宴中心</div>
+            <div class="cd">小红书 · 参与运营，2644 次赞与收藏</div>
+            <span class="cl">小红书主页 ↗</span>
+          </div>
+        </a>
+        <a class="channel-card" href="https://v.douyin.com/DcA1IfI-vLQ/" target="_blank" rel="noopener">
+          <div class="ic"><img src="assets/douyin.png" alt="抖音图标"></div>
+          <div class="body">
+            <div class="ct">馥朵芮礼宴中心 · 抖音</div>
+            <div class="cd">参与运营，兼顾短视频内容策划与剪辑</div>
+            <span class="cl">抖音主页 ↗</span>
+          </div>
+        </a>
+        <a class="channel-card" href="https://xhslink.com/o/7KivCHX9dhk" target="_blank" rel="noopener">
+          <div class="ic ic-text"><img class="ic-xhs" src="assets/xhs.png" alt="小红书图标"></div>
+          <div class="body">
+            <div class="ct">德立庄设计酒店</div>
+            <div class="cd">小红书 · 参与运营，2247 次赞与收藏</div>
+            <span class="cl">小红书主页 ↗</span>
+          </div>
+        </a>
+        <a class="channel-card" href="https://v.douyin.com/PGvR5ajiY_k/" target="_blank" rel="noopener">
+          <div class="ic"><img src="assets/douyin.png" alt="抖音图标"></div>
+          <div class="body">
+            <div class="ct">德立庄设计酒店 · 抖音</div>
+            <div class="cd">参与运营，兼顾短视频内容策划与剪辑</div>
+            <span class="cl">抖音主页 ↗</span>
+          </div>
+        </a>
+        <a class="channel-card" href="https://xhslink.com/o/AdklluyU7sh" target="_blank" rel="noopener">
+          <div class="ic ic-text"><img class="ic-xhs" src="assets/xhs.png" alt="小红书图标"></div>
+          <div class="body">
+            <div class="ct">蓉桦轩 · 融合川菜 · 礼宴</div>
+            <div class="cd">小红书 · 参与运营，2432 次赞与收藏</div>
+            <span class="cl">小红书主页 ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>段仟 · 个人简历作品集</span>
+  <span>2026.12</span>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <span class="close" id="lbClose">×</span>
+  <div class="lb-stage"><img id="lbImg" src="" alt=""></div>
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<script>
+/* ===== 作品分组数据 ===== */
+var GROUPS = [
+  {cat:"space", title:"园区文化墙与形象墙", desc:"设计方案 → 施工落地", items:[
+    {img:"a2-wall-real.jpg", title:"园区文化墙 · 施工落地", note:"落地实景"},
+    {img:"a2-wall-plan.jpg", title:"园区文化墙 · 设计方案", note:"设计稿"},
+    {img:"service-center.jpg", title:"市场服务中心文化墙 · 定稿", note:"设计稿"},
+    {img:"service-center-real.jpg", title:"市场服务中心文化墙 · 落地实景", note:"落地实景"}
+  ]},
+  {cat:"space", title:"标识导视与精神堡垒", desc:"室内外标识、入口碑与大门形象", items:[
+    {img:"spirit-fort.jpg", title:"精神堡垒 · 落地", note:"落地实景"},
+    {img:"entrance-monument.jpg", title:"入口标识碑 · 落地", note:"落地实景"},
+    {img:"indoor-logo.jpg", title:"室内 LOGO 制作 · 落地", note:"落地实景"},
+    {img:"outdoor-vi.jpg", title:"室外 VI 标识 · 落地", note:"落地实景"},
+    {img:"outdoor-vi-2.jpg", title:"室外 VI 标识 · 现场", note:"落地实景"},
+    {img:"factory-gate.jpg", title:"食品厂正大门形象 · 落地", note:"落地实景"}
+  ]},
+  {cat:"space", title:"楼体广告与道旗", desc:"方案、效果示意到现场落地", items:[
+    {img:"building-ad-full.jpg", title:"楼体全幅广告 · 落地", note:"落地实景"},
+    {img:"building-ad.jpg", title:"楼体广告 · 落地", note:"落地实景"},
+    {img:"flag-plan.jpg", title:"道旗与楼体广告 · 方案", note:"设计稿"},
+    {img:"flag-mock.jpg", title:"道旗广告 · 效果示意", note:"效果图"},
+    {img:"flag-real.jpg", title:"道旗与楼体广告 · 落地", note:"落地实景"}
+  ]},
+  {cat:"space", title:"招商活动与空间示意", desc:"活动落地与园区划分示意", items:[
+    {img:"investment-event.jpg", title:"招商活动 · 策划落地", note:"活动落地"},
+    {img:"investment-event-2.jpg", title:"招商活动 · 现场记录", note:"活动落地"},
+    {img:"zone-plan.jpg", title:"园区新区划分示意图", note:"设计稿"}
+  ]},
+
+  {cat:"print", title:"红酒系列宣传海报", desc:"电商节点与品牌海报系列", items:[
+    {img:"wine-jd.png", title:"红酒京东 618 宣传海报", note:"电商海报"},
+    {img:"wine-poster.jpg", title:"红酒宣传海报 · 系列一", note:"海报"},
+    {img:"wine-poster-2.jpg", title:"红酒宣传海报 · 系列二", note:"海报"},
+    {img:"wine-poster-3.jpg", title:"红酒宣传海报 · 系列三", note:"海报"},
+    {img:"wine-poster-4.jpg", title:"红酒宣传海报 · 系列四", note:"海报"},
+    {img:"wine-poster-5.jpg", title:"红酒宣传海报 · 系列五", note:"海报"},
+    {img:"wine-poster-6.jpg", title:"红酒宣传海报 · 系列六", note:"海报"},
+    {img:"wine-poster-7.jpg", title:"红酒宣传海报 · 系列七", note:"海报"}
+  ]},
+  {cat:"standard", title:"红酒折页与产品画册", desc:"折页封面、内页与产品宣传册", items:[
+    {img:"wine-leaflet-2.jpg", title:"红酒宣传折页 · 封面", note:"折页物料"},
+    {img:"wine-leaflet.jpg", title:"红酒宣传折页 · 内页", note:"折页物料"},
+    {img:"wine-album.jpg", title:"红酒产品宣传画册", note:"画册物料"}
+  ]},
+  {cat:"print", title:"嘉运通连锁活动物料", desc:"周年庆、DP 点与节庆活动", items:[
+    {img:"jyt-10th.jpg", title:"嘉运通 10 周年庆水牌", note:"平面物料"},
+    {img:"jyt-newyear-dp.jpg", title:"商场新年 DP 点设计", note:"平面物料"},
+    {img:"jyt-torch.jpg", title:"西昌火把节活动物料", note:"活动物料"}
+  ]},
+  {cat:"print", title:"其他品牌海报", desc:"品牌主题视觉海报", items:[
+    {img:"shanhua.jpg", title:"缮婳品牌海报", note:"海报"},
+    {img:"xiangzhidu-xmas.jpg", title:"香织度圣诞主题海报", note:"品牌物料"}
+  ]},
+
+  {cat:"standard", title:"企业宣传画册", desc:"园区品牌画册内页", items:[
+    {img:"corp-album-1.jpg", title:"企业画册 · 内页一", note:"品牌画册"},
+    {img:"corp-album-2.jpg", title:"企业画册 · 内页二", note:"品牌画册"},
+    {img:"corp-album-3.jpg", title:"企业画册 · 内页三", note:"品牌画册"}
+  ]},
+  {cat:"standard", title:"员工手册", desc:"制度手册版式设计", items:[
+    {img:"handbook-1.jpg", title:"员工手册 · 页面一", note:"手册"},
+    {img:"handbook-2.jpg", title:"员工手册 · 页面二", note:"手册"},
+    {img:"handbook-3.jpg", title:"员工手册 · 页面三", note:"手册"}
+  ]},
+  {cat:"standard", title:"VI 手册 · 品牌视觉规范", desc:"标志、色彩、辅助图形与物料应用", items:[
+    {img:"vi-manual-montage.jpg", title:"VI 手册 · 选页合集", note:"品牌视觉规范"},
+    {img:"vi-1.jpg", title:"LOGO 标志标准组合", note:"基础系统"},
+    {img:"vi-2.jpg", title:"辅助图形 · 鱼虾产品层级", note:"基础系统"},
+    {img:"vi-3.jpg", title:"品牌标准色彩", note:"基础系统"},
+    {img:"vi-4.jpg", title:"工作证应用", note:"办公物料"},
+    {img:"vi-5.jpg", title:"环保手提袋应用", note:"办公物料"},
+    {img:"vi-6.jpg", title:"员工服装规范", note:"员工形象"},
+    {img:"vi-7.jpg", title:"分区导视标识", note:"导视系统"},
+    {img:"vi-8.jpg", title:"车体广告应用", note:"户外广告"}
+  ]},
+
+  {cat:"print", title:"2023 年节庆贺卡", desc:"节点节气视觉问候", items:[
+    {img:"card-23-midautumn.jpg", title:"节庆贺卡 · 23 年中秋", note:"节庆物料"},
+    {img:"card-23-labor.jpg", title:"节庆贺卡 · 23 年劳动节", note:"节庆物料"}
+  ]},
+  {cat:"print", title:"2024 年节庆贺卡", desc:"开工、节气与节日问候", items:[
+    {img:"card-24-winter.jpg", title:"节庆贺卡 · 24 年冬至", note:"节庆物料"},
+    {img:"card-24-labor.jpg", title:"节庆贺卡 · 24 年劳动节", note:"节庆物料"},
+    {img:"card-24-xiaoxue.jpg", title:"节庆贺卡 · 24 年小雪", note:"节庆物料"},
+    {img:"card-24-opening.jpg", title:"节庆贺卡 · 24 年开工", note:"节庆物料"},
+    {img:"card-24-father.jpg", title:"节庆贺卡 · 24 年父亲节", note:"节庆物料"},
+    {img:"card-24-autumn.jpg", title:"节庆贺卡 · 24 年秋分", note:"节庆物料"}
+  ]},
+  {cat:"print", title:"2025 年节庆贺卡", desc:"元旦、节气与节日问候", items:[
+    {img:"card-25-newyear.png", title:"节庆贺卡 · 25 年元旦", note:"节庆物料"},
+    {img:"card-25-midautumn.jpg", title:"节庆贺卡 · 25 年中秋", note:"节庆物料"},
+    {img:"card-25-labor.jpg", title:"节庆贺卡 · 25 年劳动节", note:"节庆物料"},
+    {img:"card-25-chushu.jpg", title:"节庆贺卡 · 25 年处暑", note:"节庆物料"},
+    {img:"card-25-xiaoman.jpg", title:"节庆贺卡 · 25 年小满", note:"节庆物料"},
+    {img:"card-25-liqiu.jpg", title:"节庆贺卡 · 25 年立秋", note:"节庆物料"}
+  ]}
+];
+
+var CATS = [
+  {key:"all", label:"全部"},
+  {key:"standard", label:"规范标准"},
+  {key:"print", label:"平面设计"},
+  {key:"space", label:"落地施工"}
+];
+
+/* ===== 作品渲染 ===== */
+var masonry = document.getElementById("masonry");
+var moreWrap = document.getElementById("moreWrap");
+var bar = document.getElementById("filterBar");
+var active = "all";
+var LIMIT = 12;
+var expanded = false;
+
+function currentWorks(){
+  var list = GROUPS.filter(function(g){ return active==="all" || g.cat===active; });
+  var flat = [];
+  list.forEach(function(g){
+    g.items.forEach(function(w){ flat.push({img:w.img, title:w.title, note:w.note, group:g.title}); });
+  });
+  return flat;
+}
+
+function renderFilter(){
+  bar.innerHTML = "";
+  CATS.forEach(function(c){
+    var b = document.createElement("button");
+    b.className = "filter-btn" + (c.key===active?" active":"");
+    b.textContent = c.label;
+    b.onclick = function(){ active = c.key; expanded = false; renderFilter(); renderMasonry(); };
+    bar.appendChild(b);
+  });
+}
+
+function renderMasonry(){
+  var flat = currentWorks();
+  masonry.innerHTML = "";
+  moreWrap.innerHTML = "";
+  var shown = expanded ? flat : flat.slice(0, LIMIT);
+  shown.forEach(function(w){
+    var item = document.createElement("div");
+    item.className = "m-item";
+    item.innerHTML =
+      '<img src="assets/works/'+w.img+'" alt="'+w.title+'" loading="lazy">'+
+      '<div class="m-cap"><div class="mt">'+w.title+'</div><div class="md">'+w.note+'</div></div>';
+    item.onclick = function(){ openItem(w); };
+    masonry.appendChild(item);
+  });
+  if(flat.length > LIMIT){
+    var more = document.createElement("button");
+    more.className = "more-btn";
+    more.textContent = expanded ? "收起 ▴" : "展示更多 ▾";
+    more.onclick = function(){ expanded = !expanded; renderMasonry(); };
+    moreWrap.appendChild(more);
+  }
+}
+
+/* ===== tab 切换 ===== */
+var tabs = document.getElementById("tabs");
+tabs.addEventListener("click", function(e){
+  var btn = e.target.closest(".tab");
+  if(!btn) return;
+  document.querySelectorAll(".tab").forEach(function(t){ t.classList.remove("active"); });
+  document.querySelectorAll(".panel").forEach(function(p){ p.classList.remove("active"); });
+  btn.classList.add("active");
+  document.getElementById("panel-" + btn.dataset.panel).classList.add("active");
+});
+
+/* ===== 单图灯箱（同分类可左右切换） ===== */
+var lb = document.getElementById("lightbox");
+var lbImg = document.getElementById("lbImg");
+var lbCap = document.getElementById("lbCap");
+var lbWorks = [];
+var lbIdx = 0;
+
+function showItem(i){
+  lbIdx = (i + lbWorks.length) % lbWorks.length;
+  var w = lbWorks[lbIdx];
+  lbImg.src = "assets/works/"+w.img;
+  lbCap.textContent = w.title + " · " + w.note;
+}
+
+function openItem(w){
+  lbWorks = currentWorks();
+  var i = lbWorks.findIndex(function(x){ return x.img===w.img; });
+  showItem(i < 0 ? 0 : i);
+  lb.classList.add("open");
+}
+
+document.getElementById("lbClose").onclick = function(){ lb.classList.remove("open"); };
+lb.onclick = function(e){ if(e.target===lb) lb.classList.remove("open"); };
+document.addEventListener("keydown", function(e){
+  if(!lb.classList.contains("open")) return;
+  if(e.key==="Escape"){ lb.classList.remove("open"); }
+  else if(e.key==="ArrowLeft"){ showItem(lbIdx-1); }
+  else if(e.key==="ArrowRight"){ showItem(lbIdx+1); }
+});
+
+renderFilter();
+renderMasonry();
+</script>
+</body>
+</html>
